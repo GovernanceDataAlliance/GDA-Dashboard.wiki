@@ -40,6 +40,7 @@ As above, the front-end will use Backbone (supplemented by Backbone Marionette t
 
 The controller/view hierarchy will probably look something like this:
 
+```
 -App
 -Router
 
@@ -59,6 +60,7 @@ The controller/view hierarchy will probably look something like this:
 ---CountryListView
 
 --ComparisonView
+```
 
 We will use Marionette regions
 We will use CompositeViews and ItemViews to handle the rendering of Indicators.

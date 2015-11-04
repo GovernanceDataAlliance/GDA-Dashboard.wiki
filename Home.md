@@ -117,7 +117,6 @@ CountryCollection
 
 IndicatorCollection
     Indicator
-        IndicatorData
 ```
 
 All collections will hook straight up to CartoDB and opaquely run queries, then create and return the matching models. We might use Backbone Relational to make model handling easier, but that might over-complicate things.

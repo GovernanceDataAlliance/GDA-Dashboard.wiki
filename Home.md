@@ -123,10 +123,10 @@ All collections will hook straight up to CartoDB and opaquely run queries, then 
 
 For all of the pages, you can use the collections to retrieve all the correct data:
 
+* Country pages: `Country.where(iso: iso), IndicatorCollection.forCountry(country: country)`
 * Country list: `CountryCollection.all`
-* Country pages: `IndicatorCollection.where(country: country)`
 * Indicator list: `IndicatorCollection.all`
-* Indicator pages: `IndicatorCollection.where(name: ...)`
+* Indicator pages: `Indicator.fetch(name: ...)`
 * Comparison page: `IndicatorCollection.where(name: [indicator1, 2], country: [country1, 2])`
 
 ## Deployment

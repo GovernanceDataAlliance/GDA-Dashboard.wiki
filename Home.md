@@ -1,12 +1,12 @@
-GDA Dashboard Spec
+# GDA Dashboard Spec
 
-Overview
+## Overview
 
 GDA will primarily be a Single Page Application (with the exception of a couple of static pages, like About and Terms & Conditions), powered by Jekyll. Jekyll is used so that product owners (such as GDA) can modify static content, like the about page text and the home page introductions (they will use a tool like http://prose.io).
 
 The actual application will be backed by a couple of CartoDB tables, which store the Indicator definitions and the actual Indicator values. The front end will be built entirely using Backbone structures (views, models and collections) which will work directly with CartoDB.
 
-File Structure
+## File Structure
 
 The basic structure of the application will look like this:
 
@@ -34,7 +34,7 @@ The basic structure of the application will look like this:
   index.html
 ```
 
-Front-end Structure
+## Front-end Structure
 
 As above, the front-end will use Backbone (supplemented by Backbone Marionette to make view rendering simple) for both rendering views and retrieving data.
 
@@ -62,18 +62,15 @@ The controller/view hierarchy will probably look something like this:
 --ComparisonView
 ```
 
-We will use Marionette regions
-We will use CompositeViews and ItemViews to handle the rendering of Indicators.
+## Routes
 
-Routes
-
-Static
+### Static
 
 * Home - /
 * About - /about
 * Privacy & Terms of Use - /terms
 
-Dynamic
+### Dynamic
 
 * Countries List - /countries
 * Country Details - /countries/GBR

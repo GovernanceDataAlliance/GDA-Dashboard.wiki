@@ -78,7 +78,7 @@ The controller/view hierarchy will probably look something like this:
 * Indexes - /indexes
 * Index details - /indexes/<id>
 
-Data Model
+## Data Model
 
 The data model is relatively simple:
 
@@ -126,6 +126,6 @@ For all of the pages, you can use the collections to retrieve all the correct da
 * Indicator pages: `IndicatorCollection.where(name: ...)`
 * Comparison page: `IndicatorCollection.where(name: [indicator1, 2], country: [country1, 2])`
 
-Deployment
+## Deployment
 
 The application will be deployed to Github pages for staging/development. In production, we'll need some sort of CI server (like Travis) to run the builds so that the users modify static content don't need any knowledge of deployment/compilation.

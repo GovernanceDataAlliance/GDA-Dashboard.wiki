@@ -40,7 +40,7 @@ The basic structure of the application will look like this:
 
 As above, the front-end will use Backbone (supplemented by Backbone Marionette to make view rendering simple) for both rendering views and retrieving data.
 
-There will be separate HTML files for each major route, such as index.html for /, and counties.html for /countries.
+There will be separate HTML files for each major route, such as index.html for /, and counties.html for /countries. The reason for this is that the client will need to be able to edit the content directly, and so keeping the static pages separate from the Javascript is better.
 
 The controller/view hierarchy will probably look something like this:
 
